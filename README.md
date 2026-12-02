@@ -5,9 +5,14 @@
 本系統於 2026-10-19 分為兩個獨立網站：
 
 - 本儲存庫：認識使用大量危險物廠場、相關規定及指引、事業單位公開紀錄查詢。
-- [含統計系統](https://fefe9487.github.io/fire-explosion-risk-site/)：[fire-explosion-risk-site](https://github.com/Fefe9487/fire-explosion-risk-site)，保留完整舊版的裁罰統計、職災類型與分析功能。
+- 含統計系統（私人儲存庫）保留舊版的裁罰統計、職災類型與分析功能。[fire-explosion-risk-site](https://github.com/Fefe9487/fire-explosion-risk-site)
 
 分版前的 B 版原始碼保留於標籤 `before-system-split-20261019`（`007418d0338231956de79ae7cf785d4735835e68`）。
+
+## 廠商對接
+
+- [JSON 欄位對照 CSV](docs/vendor-handoff/field-mapping.csv)
+- [前台顯示、排序與後台維護確認事項](docs/vendor-handoff/README.md)
 
 ## 頁面
 
